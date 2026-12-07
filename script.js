@@ -2,7 +2,7 @@
 
 /* ===== غيّر القيم دي بس ===== */
 const PASSWORD = "1432025";                 // الباسوورد
-const HINT = "Hint: 😉تاريخ أول مرة اتعرفنا"; // تلميح للباسوورد (سيبه "" لو مش عايزه)
+const HINT = "Hint: 😉تاريخ أول مرة اتكلمنا"; // تلميح للباسوورد (سيبه "" لو مش عايزه)
 const NAME = "كوكي";                 // اسم صاحب الجواب
 const SENDER = "رئه";                    // اسم المرسل
 const MESSAGE = "Happy birthday to my favorite person. ❤️ I hope you know how much I love you and how incredibly special you are to me. You’re not just someone in my life, you’re someone so close to my heart, someone I never want to lose. You’re genuinely one of the sweetest and most beautiful things life has ever brought me, and I’m so lucky to have you.I can’t even put into words how much you mean to me, but I hope you always feel how loved and appreciated you are. I wish I could give you all the happiness in the world, because you deserve every little bit of it. I love you so, so much. More than I say, more than I show, and probably more than you’ll ever realize. I’m beyond grateful that out of all the people in this world, I got to know you and have you this close to my heart ya at3am w agmal w a8la kokiiiii♥️";
@@ -66,7 +66,7 @@ function checkPassword() {
       setTimeout(() => { lock.hidden = true; }, 900);
     }, 500);
   } else {
-    err.textContent = "انت نسيت اول مره اتقابلنا كانت امتي ولا ايه🤨";
+    err.textContent = "انت نسيت اول مره اتكلمنا كانت امتي ولا ايه🤨";
     lockCard.classList.remove("shake");
     void lockCard.offsetWidth;
     lockCard.classList.add("shake");
